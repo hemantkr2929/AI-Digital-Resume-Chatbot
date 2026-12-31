@@ -1,0 +1,327 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [9 0 R 12 0 R] /Count 2 >>
+endobj
+5 0 obj
+<< /Length 10158 >>
+stream
+0.102 0.212 0.365 rg
+BT /F2 18 Tf 1 0 0 1 223.16 803.89 Tm (HEMANT KUMAR) Tj ET
+0.200 0.255 0.333 rg
+BT /F2 9.4 Tf 1 0 0 1 119.18 788.89 Tm (Full Stack Developer | React.js | Node.js | Express.js | TypeScript | Tailwind CSS) Tj ET
+0.118 0.227 0.541 rg
+BT /F1 8.9 Tf 1 0 0 1 76.57 775.89 Tm (hemantkr2929@gmail.com) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.9 Tf 1 0 0 1 183.04 775.89 Tm (  |  +91-9625186115  |  ) Tj ET
+0.118 0.227 0.541 rg
+BT /F1 8.9 Tf 1 0 0 1 275.01 775.89 Tm (linkedin.com/in/hemant-kumar28) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 8.9 Tf 1 0 0 1 403.60 775.89 Tm (  |  ) Tj ET
+0.118 0.227 0.541 rg
+BT /F1 8.9 Tf 1 0 0 1 415.81 775.89 Tm (github.com/hemantkr2929) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 10.2 Tf 1 0 0 1 42.00 758.89 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.102 0.212 0.365 RG
+1.20 w 42.00 754.89 m 553.28 754.89 l S
+0.122 0.161 0.216 rg
+BT /F1 9.4 Tf 1 0 0 1 42.00 741.89 Tm (Full Stack Developer with hands-on experience building scalable, responsive web applications using React.js, JavaScript) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.4 Tf 1 0 0 1 42.00 728.89 Tm (\(ES6+\), TypeScript, HTML5, CSS3, Tailwind CSS, Node.js, and Express.js. Built production React interfaces for e-learning) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.4 Tf 1 0 0 1 42.00 715.89 Tm (platforms at Infopro Learning and delivered five React, Firebase, and API-driven applications at UXDLab Software.) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.4 Tf 1 0 0 1 42.00 702.89 Tm (Independently architected CivicPulse, an end-to-end civic grievance redressal platform featuring Express REST APIs, JWT) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.4 Tf 1 0 0 1 42.00 689.89 Tm (role-based access control \(RBAC\), geospatial duplicate prevention, and multi-department workflows. Works closely with) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.4 Tf 1 0 0 1 42.00 676.89 Tm (designers and backend teams to ship clean features on deadline.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 10.2 Tf 1 0 0 1 42.00 654.89 Tm (TECHNICAL SKILLS) Tj ET
+0.102 0.212 0.365 RG
+1.20 w 42.00 650.89 m 553.28 650.89 l S
+0.070 0.090 0.150 rg
+BT /F2 9.3 Tf 1 0 0 1 42.00 637.89 Tm (Frontend:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.3 Tf 1 0 0 1 89.89 637.89 Tm (React.js, Redux, JavaScript \(ES6+\), TypeScript, HTML5, CSS3, Tailwind CSS, Bootstrap, Shadcn UI, Vite,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.3 Tf 1 0 0 1 42.00 625.09 Tm (Leaflet.js \(GIS\)) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 9.3 Tf 1 0 0 1 42.00 612.29 Tm (Backend:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.3 Tf 1 0 0 1 88.36 612.29 Tm (Node.js, Express.js, PHP, RESTful APIs, JSON, AJAX) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 9.3 Tf 1 0 0 1 42.00 599.49 Tm (Databases:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.3 Tf 1 0 0 1 96.12 599.49 Tm (MongoDB, MySQL, Firebase, Redis \(Vercel KV\), Prisma ORM) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 9.3 Tf 1 0 0 1 42.00 586.69 Tm (Security:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.3 Tf 1 0 0 1 86.29 586.69 Tm (JWT Authentication, Role-Based Access Control \(RBAC\)) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 9.3 Tf 1 0 0 1 42.00 573.89 Tm (Web Standards:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.3 Tf 1 0 0 1 117.29 573.89 Tm (Responsive Design, Mobile-First Design, Flexbox, CSS Grid, Cross-Browser Compatibility, WCAG 2.1) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.3 Tf 1 0 0 1 42.00 561.09 Tm (AA, ARIA) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 9.3 Tf 1 0 0 1 42.00 548.29 Tm (Tools:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.3 Tf 1 0 0 1 74.40 548.29 Tm (Git, GitHub, VS Code, Figma, Agile, Vercel) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 9.3 Tf 1 0 0 1 42.00 535.49 Tm (Core Concepts:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.3 Tf 1 0 0 1 115.74 535.49 Tm (Data Structures and Algorithms, Component-Based Architecture, State Management) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 10.2 Tf 1 0 0 1 42.00 515.69 Tm (WORK EXPERIENCE) Tj ET
+0.102 0.212 0.365 RG
+1.20 w 42.00 511.69 m 553.28 511.69 l S
+0.070 0.090 0.150 rg
+BT /F2 9.7 Tf 1 0 0 1 42.00 495.69 Tm (Frontend Developer | Infopro Learning, Inc.) Tj ET
+0.122 0.161 0.216 rg
+BT /F2 9.1 Tf 1 0 0 1 467.29 495.69 Tm (Apr 2026 - Sep 2026) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 482.69 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 482.69 Tm (Developed responsive, component-based user interfaces with React.js, JavaScript \(ES6+\), HTML5 and CSS3 for) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 470.29 Tm (e-learning and corporate training platforms, working across desktop, tablet and mobile.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 457.89 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 457.89 Tm (Built reusable React components and managed application state with Redux to keep the codebase scalable and easy to) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 445.49 Tm (maintain.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 433.09 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 433.09 Tm (Integrated RESTful APIs and handled JSON data fetching to power dynamic, data-driven features.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 420.69 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 420.69 Tm (Converted Figma and PSD designs into pixel-accurate, responsive interfaces in close collaboration with UX designers) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 408.29 Tm (and backend developers.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 395.89 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 395.89 Tm (Optimized front-end performance and ensured consistent rendering across browsers and devices.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 383.49 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 383.49 Tm (Used Git, GitHub and Agile workflows to collaborate with cross-functional teams and deliver features on schedule.) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 9.7 Tf 1 0 0 1 42.00 368.09 Tm (Frontend Developer | UXDLab Software) Tj ET
+0.122 0.161 0.216 rg
+BT /F2 9.1 Tf 1 0 0 1 468.81 368.09 Tm (Apr 2025 - Oct 2025) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 355.09 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 355.09 Tm (Designed and built responsive, interactive user interfaces with React, HTML5, CSS3 and Tailwind CSS across five web) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 342.69 Tm (applications, from dashboards to task-management tools.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 330.29 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 330.29 Tm (Worked with UX designers to turn designs into working screens, and with backend developers to integrate REST APIs) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 317.89 Tm (and Firebase services.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 305.49 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 305.49 Tm (Improved application performance, ensured cross-browser compatibility and built reusable components that reduced) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 293.09 Tm (duplicated code.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.5 Tf 1 0 0 1 42.00 277.69 Tm (Key Projects Delivered at UXDLab Software) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 9.4 Tf 1 0 0 1 42.00 263.19 Tm (IBY Outlet - Company Inventory Dashboard \(React, HTML5, CSS3, REST APIs\)) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 251.19 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 251.19 Tm (Built a custom dashboard to manage the company's metal-parts inventory.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 238.79 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 238.79 Tm (Integrated REST APIs to display and update dynamic warehouse data.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 226.39 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 226.39 Tm (Created reusable, responsive components and fixed bugs to keep the application stable.) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 9.4 Tf 1 0 0 1 42.00 211.99 Tm (MaxPod Dashboard - Property Selling Platform \(React, Firebase, Tailwind CSS\)) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 199.99 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 199.99 Tm (Built a responsive dashboard with property listing and management features, with user authentication and data storage) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 187.59 Tm (using Firebase.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 175.19 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 175.19 Tm (Delivered a clean user experience with React, HTML5, CSS3 and Tailwind CSS.) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 9.4 Tf 1 0 0 1 42.00 160.79 Tm (OmniPreneur - Self Development Website \(HTML5, CSS3, JavaScript, Firebase\)) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 148.79 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 148.79 Tm (Built a multi-language \(English and Arabic\) platform with Firebase integration.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 136.39 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 136.39 Tm (Enabled users to manage their tasks with secure data storage.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 123.99 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 123.99 Tm (Delivered a responsive, accessible UI with dynamic features.) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 9.4 Tf 1 0 0 1 42.00 109.59 Tm (UXDLab CRM - Task Management Dashboard \(React, HTML5, CSS3, REST APIs\)) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 97.59 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 97.59 Tm (Built a user task management dashboard with REST API integration.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 85.19 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 85.19 Tm (Created modular UI components that improved code reusability across the application.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 72.79 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 72.79 Tm (Followed a maintainable, scalable front-end architecture.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Annot /Subtype /Link /Rect [76.57 773.89 183.04 785.89] /Border [0 0 0] /A << /Type /Action /S /URI /URI (mailto:hemantkr2929@gmail.com) >> >>
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [275.01 773.89 403.60 785.89] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://linkedin.com/in/hemant-kumar28) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [415.81 773.89 518.71 785.89] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://github.com/hemantkr2929) >> >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R /Annots [6 0 R 7 0 R 8 0 R] >>
+endobj
+10 0 obj
+<< /Length 4579 >>
+stream
+0.070 0.090 0.150 rg
+BT /F2 9.4 Tf 1 0 0 1 42.00 801.89 Tm (EHR - Diet Management Website \(React, HTML5, CSS3, REST APIs, JWT\)) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 789.89 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 789.89 Tm (Built a diet tracking system with weekly graph-based data visualization.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 777.49 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 777.49 Tm (Secured user data access with JWT authentication.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 765.09 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 765.09 Tm (Integrated REST APIs to load and update data dynamically.) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 9.7 Tf 1 0 0 1 42.00 749.69 Tm (Frontend Developer Intern | Cognifyz) Tj ET
+0.122 0.161 0.216 rg
+BT /F2 9.1 Tf 1 0 0 1 467.28 749.69 Tm (Dec 2024 - Jan 2025) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 736.69 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 736.69 Tm (Built a pizza ordering website with React, HTML5 and CSS3 featuring an interactive, user-friendly interface.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 724.29 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 724.29 Tm (Applied state management and reusable components to keep the UI scalable.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 10.2 Tf 1 0 0 1 42.00 704.89 Tm (FEATURED FULL-STACK PROJECT) Tj ET
+0.102 0.212 0.365 RG
+1.20 w 42.00 700.89 m 553.28 700.89 l S
+0.070 0.090 0.150 rg
+BT /F2 9.7 Tf 1 0 0 1 42.00 684.89 Tm (CivicPulse - Smart Civic Grievance Redressal Platform) Tj ET
+0.118 0.227 0.541 rg
+BT /F1 9.1 Tf 1 0 0 1 406.11 684.89 Tm (github.com/hemantkr2929/civicpulse) Tj ET
+0.278 0.333 0.412 rg
+BT /F3 8.8 Tf 1 0 0 1 42.00 671.89 Tm (Tech Stack: React.js, Vite, Tailwind CSS, Node.js, Express.js, TypeScript, JWT, Leaflet.js, Vercel) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 659.39 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 659.39 Tm (Architected a full-stack bilingual \(English/Hindi\) civic issue portal enabling frictionless public complaint registration with) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 646.99 Tm (live GPS coordinates, interactive Leaflet map pinning, and photo evidence management.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 634.59 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 634.59 Tm (Built a modular Express + TypeScript REST API with 4-tier JWT Role-Based Access Control \(RBAC\) separating Citizen,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 622.19 Tm (6 Departmental Staff queues \(PWD, Sanitation, Water, Lighting, Drainage, Encroachment\), Control Room Admin, and) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 609.79 Tm (Commissioner dashboards.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 597.39 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 597.39 Tm (Implemented a 150-meter geospatial duplicate detection algorithm to prevent redundant tickets and reduce municipal) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 584.99 Tm (dispatch overhead, alongside unique #GNN-2026-XXX lifecycle tracking \(Submitted -> Verified -> Assigned ->) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 572.59 Tm (In-Progress -> Resolved -> Closed\).) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 9.2 Tf 1 0 0 1 48.00 560.19 Tm (-) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 560.19 Tm (Designed a two-way accountability workflow requiring staff photo remediation reports before resolution and citizen) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 9.2 Tf 1 0 0 1 58.00 547.79 Tm (verification prior to final ticket closure, configured for multi-service Vercel deployment with Redis KV persistence.) Tj ET
+0.102 0.212 0.365 rg
+BT /F2 10.2 Tf 1 0 0 1 42.00 528.39 Tm (EDUCATION) Tj ET
+0.102 0.212 0.365 RG
+1.20 w 42.00 524.39 m 553.28 524.39 l S
+0.070 0.090 0.150 rg
+BT /F2 9.7 Tf 1 0 0 1 42.00 508.39 Tm (Master of Computer Applications \(MCA\)) Tj ET
+0.122 0.161 0.216 rg
+BT /F2 9.1 Tf 1 0 0 1 504.71 508.39 Tm (2022 - 2024) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.2 Tf 1 0 0 1 42.00 495.39 Tm (Hi-Tech Institute of Engineering & Technology \(AKTU\)) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 9.7 Tf 1 0 0 1 42.00 479.39 Tm (Bachelor of Computer Applications \(BCA\)) Tj ET
+0.122 0.161 0.216 rg
+BT /F2 9.1 Tf 1 0 0 1 504.71 479.39 Tm (2016 - 2019) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 9.2 Tf 1 0 0 1 42.00 466.39 Tm (HR Institute of Technology, Ghaziabad \(CCSU\)) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [406.11 682.89 553.28 694.89] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://github.com/hemantkr2929/civicpulse) >> >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 10 0 R /Annots [11 0 R] >>
+endobj
+13 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000106 00000 n 
+0000000208 00000 n 
+0000000313 00000 n 
+0000000377 00000 n 
+0000010588 00000 n 
+0000010756 00000 n 
+0000010934 00000 n 
+0000011105 00000 n 
+0000011285 00000 n 
+0000015917 00000 n 
+0000016100 00000 n 
+0000016271 00000 n 
+trailer
+<< /Size 14 /Root 13 0 R >>
+startxref
+16321
+%%EOF
