@@ -12,10 +12,7 @@ load_dotenv()
 
 app = Flask(__name__)
 
-CORS(app, origins=[
-    "http://localhost:5173",
-    "http://127.0.0.1:5173"
-])
+CORS(app)
 
 # -----------------------------
 # GROQ CONFIGURATION
@@ -29,6 +26,7 @@ if not my_api_key:
 client = Groq(api_key=my_api_key)
 
 MODEL = "openai/gpt-oss-120b"
+# MODEL = "llama-3.1-8b-instant"
 
 BASE_DIR = Path(__file__).resolve().parent
 
@@ -545,6 +543,7 @@ def normalize_markdown_spacing(text):
 # CHAT API
 # -----------------------------
 
+@app.route("/api/chat", methods=["POST"])
 @app.route("/chat", methods=["POST"])
 def chat():
 
@@ -583,19 +582,13 @@ def chat():
 
             # Collect the generated answer so spacing can be normalized
             # before it is sent to the frontend.
-            answer_parts = []
-
+            sent_any = False
             for chunk in stream:
                 content = chunk.choices[0].delta.content
                 if content:
-                    answer_parts.append(content)
-
-            answer = "".join(answer_parts)
-            answer = normalize_markdown_spacing(answer)
-
-            if answer:
-                yield answer
-            else:
+                    sent_any = True
+                    yield content
+            if not sent_any:
                 yield "I could not generate an answer. Please try again."
 
         except Exception as e:
