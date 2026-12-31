@@ -24,7 +24,7 @@ if not my_api_key:
 
 client = Groq(api_key=my_api_key)
 
-MODEL = "llama-3.1-8b-instant"
+MODEL = "openai/gpt-oss-120b"
 
 BASE_DIR = Path(__file__).resolve().parent
 
