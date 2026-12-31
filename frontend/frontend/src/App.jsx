@@ -93,8 +93,10 @@ const profile = {
 // LocalStorage key
 const storageKey = "resume-book-chats-v1";
 
-// Backend API URL
-const API_URL = "http://127.0.0.1:5000/chat";
+// Backend API URL (local dev -> Flask 127.0.0.1:5000, production/Vercel -> /api/chat)
+const API_URL =
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.DEV ? "http://127.0.0.1:5000/api/chat" : "/api/chat");
 
 // Create unique chat
 const newChat = () => ({
@@ -318,7 +320,8 @@ const [activeId, setActiveId] = useState(
     setEditing(null);
     setLoading(true);
 
-    let answer = "";
+      let answer = "";
+    let hasStreamed = false;
 
     try {
 
@@ -341,11 +344,48 @@ const [activeId, setActiveId] = useState(
         );
       }
 
-      // Backend returns plain text streaming response
-      answer = await response.text();
+      if (response.body) {
+        const reader = response.body.getReader();
+        const decoder = new TextDecoder();
+
+        while (true) {
+          const { value, done } = await reader.read();
+          if (done) break;
+
+          const chunk = decoder.decode(value, { stream: true });
+          if (!chunk) continue;
+
+          answer += chunk;
+
+          if (!hasStreamed) {
+            hasStreamed = true;
+            setLoading(false);
+          }
+
+          setChats((prev) =>
+            prev.map((c) =>
+              c.id === id
+                ? {
+                    ...c,
+                    messages: [
+                      ...updated,
+                      {
+                        role: "assistant",
+                        text: answer
+                      }
+                    ]
+                  }
+                : c
+            )
+          );
+        }
+      } else {
+        answer = await response.text();
+      }
 
       if (!answer.trim()) {
         answer = "No answer received.";
+        hasStreamed = false;
       }
 
       // Detect backend streaming error
@@ -360,30 +400,32 @@ const [activeId, setActiveId] = useState(
       answer =
         "Could not connect to the assistant. Please check that the backend is running.\n\n" +
         "Error: " + error.message;
+      hasStreamed = false;
 
     } finally {
 
-      setChats((prev) =>
-        prev.map((c) =>
-          c.id === id
-            ? {
-                ...c,
-                messages: [
-                  ...updated,
-                  {
-                    role: "assistant",
-                    text: answer
-                  }
-                ]
-              }
-            : c
-        )
-      );
+      if (!hasStreamed) {
+        setChats((prev) =>
+          prev.map((c) =>
+            c.id === id
+              ? {
+                  ...c,
+                  messages: [
+                    ...updated,
+                    {
+                      role: "assistant",
+                      text: answer
+                    }
+                  ]
+                }
+              : c
+          )
+        );
+      }
 
       setLoading(false);
     }
   }
-
   // Copy message
   async function copyMessage(text, index) {
     try {
